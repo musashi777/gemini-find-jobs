@@ -1,0 +1,17 @@
+[project]
+name = "ftcli"
+version = "0.1.0"
+description = "Assistant de Recherche d'Emploi France Travail via l'API."
+dependencies = [
+    "click>=8.0",
+    "requests>=2.31",
+    "requests-oauth2client>=0.4",
+    "python-dotenv>=1.0",
+    "rich>=13.0",
+]
+
+[project.scripts]
+# C'est la ligne magique !
+# Elle dit : "crée une commande 'ftcli' qui exécute la fonction 'cli'
+# qui se trouve dans le module 'ftcli.cli'".
+ftcli = "ftcli.cli:cli"
